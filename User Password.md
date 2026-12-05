@@ -1,4 +1,7 @@
 # SmartWeb Payment Status – Smart and Fun
+## Link Local Host
+http://localhost/SmartWeb/login.php 
+
 ## Informasi Login
 Username: `admin`
 
