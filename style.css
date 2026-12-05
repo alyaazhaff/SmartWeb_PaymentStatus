@@ -1,0 +1,59 @@
+:root {
+  --biru: #1f5fbf;
+  --biru-muda: #e8f0fc;
+  --merah: #d93a3a;
+  --kuning: #f5b800;
+  --bg: #f6f8fc;
+}
+body { background: var(--bg); font-family: "Segoe UI", system-ui, sans-serif; }
+
+.logo-badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 64px; height: 64px; border-radius: 18px;
+  background: var(--biru); color: #fff; font-weight: 800; font-size: 26px;
+}
+.logo-badge.sm { width: 34px; height: 34px; border-radius: 10px; font-size: 14px; }
+
+.login-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.login-card {
+  background: #fff; padding: 36px; border-radius: 16px; width: 100%; max-width: 400px;
+  box-shadow: 0 8px 30px rgba(31, 95, 191, .12);
+}
+.btn-primary { background: var(--biru); border-color: var(--biru); }
+.btn-primary:hover { background: #174b97; border-color: #174b97; }
+
+.layout { display: flex; min-height: 100vh; }
+.sidebar {
+  width: 240px; background: #fff; border-right: 1px solid #e3e8f2;
+  padding: 24px 16px; display: flex; flex-direction: column;
+}
+.sidebar .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 28px; padding: 0 8px; }
+.sidebar nav { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.sidebar a {
+  padding: 10px 12px; border-radius: 10px; color: #3b4660; text-decoration: none; font-weight: 500;
+}
+.sidebar a:hover { background: var(--biru-muda); }
+.sidebar a.active { background: var(--biru); color: #fff; }
+.sidebar a.logout { color: var(--merah); }
+
+.content { flex: 1; padding: 32px; }
+.date-chip {
+  background: #fff8db; color: #7a5b00; border: 1px solid #f3dd8b;
+  padding: 8px 16px; border-radius: 999px; font-weight: 600;
+}
+.stat-card {
+  background: #fff; border-radius: 14px; padding: 20px;
+  border: 1px solid #e3e8f2; border-left: 5px solid var(--biru);
+}
+.stat-card span { color: #6a758f; font-size: 14px; }
+.stat-card h2 { margin: 4px 0 0; color: var(--biru); font-weight: 800; }
+.card-box { background: #fff; border-radius: 14px; padding: 24px; border: 1px solid #e3e8f2; }
+
+.badge-late  { background: var(--merah); }
+.badge-today { background: var(--kuning); color: #3d2e00; }
+.badge-soon  { background: #fff3c4; color: #7a5b00; }
+
+@media (max-width: 768px) {
+  .layout { flex-direction: column; }
+  .sidebar { width: 100%; }
+}
